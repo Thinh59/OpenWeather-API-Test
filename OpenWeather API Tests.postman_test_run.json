@@ -1,0 +1,59 @@
+{
+	"id": "2cdf0192-fb50-414d-bcd9-8a1ed103d13d",
+	"name": "OpenWeather API Tests",
+	"timestamp": "2025-09-10T04:03:59.256Z",
+	"collection_id": "48310897-985d6044-e3da-4e2d-a98c-2fecbc58ccba",
+	"folder_id": 0,
+	"environment_id": "48310897-11813b0a-13e3-4508-9114-60bf16964441",
+	"totalPass": 2,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-09-10T04:03:58.631Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "e9c4bf93-3ac8-4389-a5ec-7ee8d843f0b3",
+			"name": "Get Current Weather",
+			"url": "https://api.openweathermap.org/data/2.5/weather?q=Hanoi&appid=6cfa927940721ec7f97eecbc0afd23e7",
+			"time": 118,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Response has weather data": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Response has weather data": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				118
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Response has weather data": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 118,
+	"collection": {
+		"requests": [
+			{
+				"id": "e9c4bf93-3ac8-4389-a5ec-7ee8d843f0b3",
+				"method": "GET"
+			}
+		]
+	}
+}
